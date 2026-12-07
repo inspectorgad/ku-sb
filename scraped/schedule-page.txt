@@ -1,6 +1,5 @@
 2027 Softball Schedule - University of Kansas
 Skip to main content
-Pause All Rotators
 University of Kansas Athletics
 Skip Ad
 Skip Scoreboard
@@ -72,14 +71,18 @@ Friday, March 12
 
 Lubbock, Texas
 
-101
-Days
+94
+days
+days
 7
-Hours
-59
-Minutes
-57
-Seconds
+hrs
+hours
+28
+mins
+minutes
+2
+secs
+seconds
 Add To Calendar
 Text Only
 2027
@@ -271,7 +274,6 @@ Apr 11
 (Sun)
 
 History
-Skip Ad
 at
 Iowa State
 
